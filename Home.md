@@ -7,3 +7,4 @@ The main themes of the release are:
 * Optimization of work with multiple threads
 * Creating an infrastructure for unit testing
 * Creating extentions points for new features
+* Beginning of writing wiki
