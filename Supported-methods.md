@@ -11,12 +11,12 @@ The description of the methods is on the official [page](https://core.telegram.o
 | auth.sendCall                 | _not implemented_ |
 | auth.signUp                   | [implemented](#authsignup) |
 | auth.signIn                   | [implemented](#authsignin) |
-| auth.logOut                   | _not implemented_ |
+| auth.logOut                   | [planned](../../issues/15) |
 | auth.sendInvites              | _not implemented_ |
-| auth.resetAuthorizations      | _not implemented_ |
-| auth.exportAuthorization      | _not implemented_ |
-| auth.importAuthorization      | _not implemented_ |
-| auth.bindTempAuthKey          | _not implemented_ |
+| auth.resetAuthorizations      | [planned](../../issues/15) |
+| auth.exportAuthorization      | [planned](../../issues/15) |
+| auth.importAuthorization      | [planned](../../issues/15) |
+| auth.bindTempAuthKey          | [planned](../../issues/15) |
 | **Working with Notifications. Settings**|        |
 | account.registerDevice        | _not implemented_ |
 | account.unregisterDevice      | _not implemented_ |
