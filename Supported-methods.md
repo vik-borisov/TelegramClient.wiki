@@ -1,7 +1,105 @@
-| Method          | Status        |
-| --------------- |:-------------:|
-| auth.checkPhone |  |
-| auth.sendCode   |
-| auth.sendCode   |
-| auth.sendCode   |
-| auth.sendCode   |
+# EDITING
+
+| Method                        | Status          |
+| ------------------------------|:---------------:|
+| *Registration / Authorization* |                 |
+| auth.checkPhone               | _not implemented_ |
+| auth.sendCode                 | _not implemented_ | 
+| auth.sendSms                  | _not implemented_ |
+| auth.sendCall                 | _not implemented_ |
+| auth.signUp                   | _not implemented_ |
+| auth.signIn                   | _not implemented_ |
+| auth.logOut                   | _not implemented_ |
+| auth.sendInvites              | _not implemented_ |
+| auth.resetAuthorizations      | _not implemented_ |
+| auth.exportAuthorization      | _not implemented_ |
+| auth.importAuthorization      | _not implemented_ |
+| auth.bindTempAuthKey          | _not implemented_ |
+| *Working with Notifications. Settings*|        |
+| account.registerDevice        | _not implemented_ |
+| account.unregisterDevice      | _not implemented_ |
+| account.updateNotifySettings  | _not implemented_ |
+| account.getNotifySettings     | _not implemented_ |
+| account.resetNotifySettings   | _not implemented_ |
+| account.updateProfile         | _not implemented_ |
+| account.updateStatus          | _not implemented_ |
+| account.uploadProfilePhoto    | _not implemented_ |
+| account.updateProfilePhoto    | _not implemented_ |
+| account.getWallPapers         | _not implemented_ |
+| *Working with Users*         |                 |
+| users.getUsers                | _not implemented_ |
+| users.getFullUser             | _not implemented_ |
+| photos.getUserPhotos          | _not implemented_ |
+| account.checkUsername         | _not implemented_ |
+| account.updateUsername        | _not implemented_ |
+| *Working with Contacts*      |                 |
+| contacts.getStatuses          | _not implemented_ |
+| contacts.getContacts          | _not implemented_ |
+| contacts.importContacts       | _not implemented_ |
+| contacts.deleteContact        | _not implemented_ |
+| contacts.deleteContacts       | _not implemented_ |
+| *Working with the Black List*|                 |
+| contacts.block                | _not implemented_ |
+| contacts.unblock              | _not implemented_ |
+| contacts.getBlocked           | _not implemented_ |
+| *Working with Messages*      |                 |
+| messages.sendMessage          | _not implemented_ |
+| messages.sendMedia            | _not implemented_ |
+| messages.setTyping            | _not implemented_ |
+| messages.getMessages          | _not implemented_ |
+| messages.getDialogs           | _not implemented_ |
+| messages.getHistory           | _not implemented_ |
+| messages.search               | _not implemented_ |
+| messages.readHistory          | _not implemented_ |
+| messages.readMessageContents  | _not implemented_ |
+| messages.deleteHistory        | _not implemented_ |
+| messages.deleteMessages       | _not implemented_ |
+| messages.receivedMessages     | _not implemented_ |
+| messages.forwardMessage       | _not implemented_ |
+| messages.forwardMessages      | _not implemented_ |
+| messages.sendBroadcast        | _not implemented_ |
+| *Working with Chats*         |                 |
+| messages.getChats             | _not implemented_ |
+| messages.getFullChat          | _not implemented_ |
+| messages.editChatTitle        | _not implemented_ |
+| messages.editChatPhoto        | _not implemented_ |
+| messages.addChatUser          | _not implemented_ |
+| messages.deleteChatUser       | _not implemented_ |
+| messages.createChat           | _not implemented_ |
+| *Working with Secret Chats*  |                 |
+| messages.getDhConfig          | _not implemented_ |
+| messages.requestEncryption    | _not implemented_ |
+| messages.acceptEncryption     | _not implemented_ |
+| messages.discardEncryption    | _not implemented_ |
+| messages.setEncryptedTyping   | _not implemented_ |
+| messages.readEncryptedHistory | _not implemented_ |
+| messages.sendEncrypted        | _not implemented_ |
+| messages.sendEncryptedFile    | _not implemented_ |
+| messages.sendEncryptedService | _not implemented_ |
+| messages.receivedQueue        | _not implemented_ |
+| *Working with Geochats*      |                 |
+| geochats.getLocated           | _not implemented_ |
+| geochats.getRecents           | _not implemented_ |
+| geochats.checkin              | _not implemented_ |
+| geochats.getFullChat          | _not implemented_ |
+| geochats.editChatTitle        | _not implemented_ |
+| geochats.editChatPhoto        | _not implemented_ |
+| geochats.search               | _not implemented_ |
+| geochats.getHistory           | _not implemented_ |
+| geochats.setTyping            | _not implemented_ |
+| geochats.sendMessage          | _not implemented_ |
+| geochats.sendMedia            | _not implemented_ |
+| geochats.createGeoChat        | _not implemented_ |
+| *Working with Updates*       |                 |
+| updates.getState              | _not implemented_ |
+| updates.getDifference         | _not implemented_ |
+| *Working with Files*         |                 |
+| upload.saveFilePart           | _not implemented_ |
+| upload.saveBigFilePart        | _not implemented_ |
+| upload.getFile                | _not implemented_ |
+| *Miscellaneous*              |                 |
+| help.getConfig                | _not implemented_ |
+| help.getSupport               | _not implemented_ |
+| help.getNearestDc             | _not implemented_ |
+| help.getAppUpdate             | _not implemented_ |
+| help.getInviteText            | _not implemented_ |
