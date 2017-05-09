@@ -1,10 +1,12 @@
 ### Editing is in progress.
 
+The description of the methods is on the official [page](https://core.telegram.org/methods) of the Telegrams
+
 | Method                        | Status          |
 | ------------------------------|:---------------:|
 | **Registration / Authorization** |                 |
 | auth.checkPhone               | _not implemented_ |
-| auth.sendCode                 | _not implemented_ | 
+| auth.sendCode                 |[implemented](#auth.sendCode)| 
 | auth.sendSms                  | _not implemented_ |
 | auth.sendCall                 | _not implemented_ |
 | auth.signUp                   | _not implemented_ |
@@ -103,3 +105,10 @@
 | help.getNearestDc             | _not implemented_ |
 | help.getAppUpdate             | _not implemented_ |
 | help.getInviteText            | _not implemented_ |
+
+***
+
+## auth.sendCode
+`var hash = await client.SendCodeRequestAsync(NumberToAuthenticate);`
+
+`hash` used in _auth.signIn_ method
