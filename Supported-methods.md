@@ -6,7 +6,7 @@ The description of the methods is on the official [page](https://core.telegram.o
 | ------------------------------|:---------------:|
 | **Registration / Authorization** |                 |
 | auth.checkPhone               | _not implemented_ |
-| auth.sendCode                 |[implemented](#auth.sendCode)| 
+| auth.sendCode                 |[implemented](#authsendCode)| 
 | auth.sendSms                  | _not implemented_ |
 | auth.sendCall                 | _not implemented_ |
 | auth.signUp                   | _not implemented_ |
