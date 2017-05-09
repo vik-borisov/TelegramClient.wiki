@@ -5,12 +5,12 @@ The description of the methods is on the official [page](https://core.telegram.o
 | Method                        | Status          |
 | ------------------------------|:---------------:|
 | **Registration / Authorization** |                 |
-| auth.checkPhone               | _not implemented_ |
-| auth.sendCode                 |[implemented](#authsendcode)| 
+| auth.checkPhone               | [implemented](#authcheckphone) |
+| auth.sendCode                 | [implemented](#authsendcode) | 
 | auth.sendSms                  | _not implemented_ |
 | auth.sendCall                 | _not implemented_ |
-| auth.signUp                   | _not implemented_ |
-| auth.signIn                   | _not implemented_ |
+| auth.signUp                   | [implemented](#authsignup) |
+| auth.signIn                   | [implemented](#authsignin) |
 | auth.logOut                   | _not implemented_ |
 | auth.sendInvites              | _not implemented_ |
 | auth.resetAuthorizations      | _not implemented_ |
@@ -36,7 +36,7 @@ The description of the methods is on the official [page](https://core.telegram.o
 | account.updateUsername        | _not implemented_ |
 | **Working with Contacts**      |                 |
 | contacts.getStatuses          | _not implemented_ |
-| contacts.getContacts          | _not implemented_ |
+| contacts.getContacts          | [implemented](#contactsgetcontacts) |
 | contacts.importContacts       | _not implemented_ |
 | contacts.deleteContact        | _not implemented_ |
 | contacts.deleteContacts       | _not implemented_ |
@@ -47,11 +47,11 @@ The description of the methods is on the official [page](https://core.telegram.o
 | **Working with Messages**      |                 |
 | messages.sendMessage          | _not implemented_ |
 | messages.sendMedia            | _not implemented_ |
-| messages.setTyping            | _not implemented_ |
+| messages.setTyping            | [implemented](#messagessettyping) |
 | messages.getMessages          | _not implemented_ |
-| messages.getDialogs           | _not implemented_ |
-| messages.getHistory           | _not implemented_ |
-| messages.search               | _not implemented_ |
+| messages.getDialogs           | [implemented](#messagesgetdialogs) |
+| messages.getHistory           | [implemented](#messagesgethistory) |
+| messages.search               | [implemented](#messagessearch) |
 | messages.readHistory          | _not implemented_ |
 | messages.readMessageContents  | _not implemented_ |
 | messages.deleteHistory        | _not implemented_ |
@@ -93,12 +93,12 @@ The description of the methods is on the official [page](https://core.telegram.o
 | geochats.sendMedia            | _not implemented_ |
 | geochats.createGeoChat        | _not implemented_ |
 | **Working with Updates**       |                 |
-| updates.getState              | _not implemented_ |
-| updates.getDifference         | _not implemented_ |
+| updates.getState              | [implemented](#updatesgetstate) |
+| updates.getDifference         | [implemented](#updatesgetdifference) |
 | **Working with Files**         |                 |
 | upload.saveFilePart           | _not implemented_ |
 | upload.saveBigFilePart        | _not implemented_ |
-| upload.getFile                | _not implemented_ |
+| upload.getFile                | [implemented](#uploadgetfile) |
 | **Miscellaneous**              |                 |
 | help.getConfig                | _not implemented_ |
 | help.getSupport               | _not implemented_ |
@@ -108,7 +108,51 @@ The description of the methods is on the official [page](https://core.telegram.o
 
 ***
 
+# Registration / Authorization
+## auth.checkPhone
+`var isRegister = await client.SendCodeRequestAsync(phoneNumber);`
+
 ## auth.sendCode
 `var hash = await client.SendCodeRequestAsync(NumberToAuthenticate);`
 
-`hash` used in _auth.signIn_ method
+## auth.signUp 
+`var user = await client.SignUpAsync(phoneNumber, phoneCodeHash, code, firstName, lastName);`
+
+`phoneCodeHash` SMS-message ID
+
+`code` is valid numerical code from the SMS-message
+
+## auth.signIn 
+`var user = await client.MakeAuthAsync(NumberToAuthenticate, hash, code);`
+
+`hash` from [auth.sendCode](#authsendcode) method
+
+`code` is valid numerical code from the SMS-message
+
+# Working with Contacts
+## contacts.getContacts 
+`var contacts = await client.GetContactsAsync();`
+
+# Working with Messages
+## messages.setTyping
+`var contacts = await client.SendTypingAsync(targetUser);`
+
+## messages.getDialogs
+`var dialogs = await client.GetUserDialogsAsync(limit);`
+
+## messages.getHistory
+`var messages = await client.GetHistoryAsync(targetUser, file, offset, maxId, limit);`
+
+## messages.search
+`var results = await client.SearchUser(targetUser, query, limit);`
+
+# Working with Updates
+## updates.getState 
+`var state = await client.GetCurrentState();`
+
+## updates.getDifference
+`var updates = await client.GetUpdates(state);`
+
+# Working with Files
+## upload.getFile   
+`var file = await client.GetFile(location, filePartSize, offcet);`
