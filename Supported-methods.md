@@ -29,45 +29,45 @@ The description of the methods is on the official [page](https://core.telegram.o
 | account.updateProfilePhoto    | _not implemented_ |
 | account.getWallPapers         | _not implemented_ |
 | **Working with Users**         |                 |
-| users.getUsers                | _not implemented_ |
-| users.getFullUser             | _not implemented_ |
-| photos.getUserPhotos          | _not implemented_ |
-| account.checkUsername         | _not implemented_ |
-| account.updateUsername        | _not implemented_ |
+| users.getUsers                | [planned](../../issues/16) |
+| users.getFullUser             | [planned](../../issues/16) |
+| photos.getUserPhotos          | [planned](../../issues/16) |
+| account.checkUsername         | [planned](../../issues/16) |
+| account.updateUsername        | [planned](../../issues/16) |
 | **Working with Contacts**      |                 |
-| contacts.getStatuses          | _not implemented_ |
+| contacts.getStatuses          | [planned](../../issues/17) |
 | contacts.getContacts          | [implemented](#contactsgetcontacts) |
-| contacts.importContacts       | _not implemented_ |
-| contacts.deleteContact        | _not implemented_ |
-| contacts.deleteContacts       | _not implemented_ |
+| contacts.importContacts       | [planned](../../issues/17) |
+| contacts.deleteContact        | [planned](../../issues/17) |
+| contacts.deleteContacts       | [planned](../../issues/17) |
 | **Working with the Black List**|                 |
 | contacts.block                | _not implemented_ |
 | contacts.unblock              | _not implemented_ |
 | contacts.getBlocked           | _not implemented_ |
 | **Working with Messages**      |                 |
-| messages.sendMessage          | _not implemented_ |
-| messages.sendMedia            | _not implemented_ |
+| messages.sendMessage          | [implemented](#messagessendmessage) |
+| messages.sendMedia            | [planned](../../issues/18) |
 | messages.setTyping            | [implemented](#messagessettyping) |
-| messages.getMessages          | _not implemented_ |
+| messages.getMessages          | [planned](../../issues/18) |
 | messages.getDialogs           | [implemented](#messagesgetdialogs) |
 | messages.getHistory           | [implemented](#messagesgethistory) |
 | messages.search               | [implemented](#messagessearch) |
-| messages.readHistory          | _not implemented_ |
-| messages.readMessageContents  | _not implemented_ |
-| messages.deleteHistory        | _not implemented_ |
-| messages.deleteMessages       | _not implemented_ |
-| messages.receivedMessages     | _not implemented_ |
-| messages.forwardMessage       | _not implemented_ |
-| messages.forwardMessages      | _not implemented_ |
-| messages.sendBroadcast        | _not implemented_ |
+| messages.readHistory          | [planned](../../issues/18) |
+| messages.readMessageContents  | [planned](../../issues/18) |
+| messages.deleteHistory        | [planned](../../issues/18) |
+| messages.deleteMessages       | [planned](../../issues/18) |
+| messages.receivedMessages     | [planned](../../issues/18) |
+| messages.forwardMessage       | [planned](../../issues/18) |
+| messages.forwardMessages      | [planned](../../issues/18) |
+| messages.sendBroadcast        | [planned](../../issues/18) |
 | **Working with Chats**         |                 |
-| messages.getChats             | _not implemented_ |
-| messages.getFullChat          | _not implemented_ |
-| messages.editChatTitle        | _not implemented_ |
-| messages.editChatPhoto        | _not implemented_ |
-| messages.addChatUser          | _not implemented_ |
-| messages.deleteChatUser       | _not implemented_ |
-| messages.createChat           | _not implemented_ |
+| messages.getChats             | [planned](../../issues/19) |
+| messages.getFullChat          | [planned](../../issues/19) |
+| messages.editChatTitle        | [planned](../../issues/19) |
+| messages.editChatPhoto        | [planned](../../issues/19) |
+| messages.addChatUser          | [planned](../../issues/19) |
+| messages.deleteChatUser       | [planned](../../issues/19) |
+| messages.createChat           | [planned](../../issues/19) |
 | **Working with Secret Chats**  |                 |
 | messages.getDhConfig          | _not implemented_ |
 | messages.requestEncryption    | _not implemented_ |
@@ -134,6 +134,9 @@ The description of the methods is on the official [page](https://core.telegram.o
 `var contacts = await client.GetContactsAsync();`
 
 # Working with Messages
+## messages.sendMessage
+`var update = await client.SendMessageAsync(targetUser, text);`
+
 ## messages.setTyping
 `var contacts = await client.SendTypingAsync(targetUser);`
 
