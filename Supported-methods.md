@@ -2,7 +2,7 @@
 
 | Method                        | Status          |
 | ------------------------------|:---------------:|
-| *Registration / Authorization* |                 |
+| **Registration / Authorization** |                 |
 | auth.checkPhone               | _not implemented_ |
 | auth.sendCode                 | _not implemented_ | 
 | auth.sendSms                  | _not implemented_ |
@@ -15,7 +15,7 @@
 | auth.exportAuthorization      | _not implemented_ |
 | auth.importAuthorization      | _not implemented_ |
 | auth.bindTempAuthKey          | _not implemented_ |
-| *Working with Notifications. Settings*|        |
+| **Working with Notifications. Settings**|        |
 | account.registerDevice        | _not implemented_ |
 | account.unregisterDevice      | _not implemented_ |
 | account.updateNotifySettings  | _not implemented_ |
@@ -26,23 +26,23 @@
 | account.uploadProfilePhoto    | _not implemented_ |
 | account.updateProfilePhoto    | _not implemented_ |
 | account.getWallPapers         | _not implemented_ |
-| *Working with Users*         |                 |
+| **Working with Users**         |                 |
 | users.getUsers                | _not implemented_ |
 | users.getFullUser             | _not implemented_ |
 | photos.getUserPhotos          | _not implemented_ |
 | account.checkUsername         | _not implemented_ |
 | account.updateUsername        | _not implemented_ |
-| *Working with Contacts*      |                 |
+| **Working with Contacts**      |                 |
 | contacts.getStatuses          | _not implemented_ |
 | contacts.getContacts          | _not implemented_ |
 | contacts.importContacts       | _not implemented_ |
 | contacts.deleteContact        | _not implemented_ |
 | contacts.deleteContacts       | _not implemented_ |
-| *Working with the Black List*|                 |
+| **Working with the Black List**|                 |
 | contacts.block                | _not implemented_ |
 | contacts.unblock              | _not implemented_ |
 | contacts.getBlocked           | _not implemented_ |
-| *Working with Messages*      |                 |
+| **Working with Messages**      |                 |
 | messages.sendMessage          | _not implemented_ |
 | messages.sendMedia            | _not implemented_ |
 | messages.setTyping            | _not implemented_ |
@@ -58,7 +58,7 @@
 | messages.forwardMessage       | _not implemented_ |
 | messages.forwardMessages      | _not implemented_ |
 | messages.sendBroadcast        | _not implemented_ |
-| *Working with Chats*         |                 |
+| **Working with Chats**         |                 |
 | messages.getChats             | _not implemented_ |
 | messages.getFullChat          | _not implemented_ |
 | messages.editChatTitle        | _not implemented_ |
@@ -66,7 +66,7 @@
 | messages.addChatUser          | _not implemented_ |
 | messages.deleteChatUser       | _not implemented_ |
 | messages.createChat           | _not implemented_ |
-| *Working with Secret Chats*  |                 |
+| **Working with Secret Chats**  |                 |
 | messages.getDhConfig          | _not implemented_ |
 | messages.requestEncryption    | _not implemented_ |
 | messages.acceptEncryption     | _not implemented_ |
@@ -77,7 +77,7 @@
 | messages.sendEncryptedFile    | _not implemented_ |
 | messages.sendEncryptedService | _not implemented_ |
 | messages.receivedQueue        | _not implemented_ |
-| *Working with Geochats*      |                 |
+| **Working with Geochats**      |                 |
 | geochats.getLocated           | _not implemented_ |
 | geochats.getRecents           | _not implemented_ |
 | geochats.checkin              | _not implemented_ |
@@ -90,14 +90,14 @@
 | geochats.sendMessage          | _not implemented_ |
 | geochats.sendMedia            | _not implemented_ |
 | geochats.createGeoChat        | _not implemented_ |
-| *Working with Updates*       |                 |
+| **Working with Updates**       |                 |
 | updates.getState              | _not implemented_ |
 | updates.getDifference         | _not implemented_ |
-| *Working with Files*         |                 |
+| **Working with Files**         |                 |
 | upload.saveFilePart           | _not implemented_ |
 | upload.saveBigFilePart        | _not implemented_ |
 | upload.getFile                | _not implemented_ |
-| *Miscellaneous*              |                 |
+| **Miscellaneous**              |                 |
 | help.getConfig                | _not implemented_ |
 | help.getSupport               | _not implemented_ |
 | help.getNearestDc             | _not implemented_ |
