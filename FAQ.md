@@ -11,5 +11,5 @@ You should create a Telegram session. See [configuration guide](./Quick-Start)
 It's likely Telegram restrictions, or a bug in TelegramClient (if you feel it's the latter, please open a Github issue). You can know the time to wait by accessing the FloodException::TimeToWait property.
 
 ### Why does TelegramClient lacks feature XXXX?
-1. See [supported methods](../wiki/Supported-methods).  If the status is "planned", the function will be developed.
+1. See [supported methods](./wiki/Supported-methods).  If the status is "planned", the function will be developed.
 2. You can be a contributor or a sponsor to speed-up developemnt of any feature.
