@@ -11,12 +11,12 @@ The description of the methods is on the official [page](https://core.telegram.o
 | auth.sendCall                 | _not implemented_ |
 | auth.signUp                   | [implemented](#authsignup) |
 | auth.signIn                   | [implemented](#authsignin) |
-| auth.logOut                   | [planned](../../issues/15) |
+| auth.logOut                   | [planned](../issues/15) |
 | auth.sendInvites              | _not implemented_ |
-| auth.resetAuthorizations      | [planned](../../issues/15) |
-| auth.exportAuthorization      | [planned](../../issues/15) |
-| auth.importAuthorization      | [planned](../../issues/15) |
-| auth.bindTempAuthKey          | [planned](../../issues/15) |
+| auth.resetAuthorizations      | [planned](../issues/15) |
+| auth.exportAuthorization      | [planned](../issues/15) |
+| auth.importAuthorization      | [planned](../issues/15) |
+| auth.bindTempAuthKey          | [planned](../issues/15) |
 | **Working with Notifications. Settings**|        |
 | account.registerDevice        | _not implemented_ |
 | account.unregisterDevice      | _not implemented_ |
@@ -29,45 +29,45 @@ The description of the methods is on the official [page](https://core.telegram.o
 | account.updateProfilePhoto    | _not implemented_ |
 | account.getWallPapers         | _not implemented_ |
 | **Working with Users**         |                 |
-| users.getUsers                | [planned](../../issues/16) |
-| users.getFullUser             | [planned](../../issues/16) |
-| photos.getUserPhotos          | [planned](../../issues/16) |
-| account.checkUsername         | [planned](../../issues/16) |
-| account.updateUsername        | [planned](../../issues/16) |
+| users.getUsers                | [planned](../issues/16) |
+| users.getFullUser             | [planned](../issues/16) |
+| photos.getUserPhotos          | [planned](../issues/16) |
+| account.checkUsername         | [planned](../issues/16) |
+| account.updateUsername        | [planned](../issues/16) |
 | **Working with Contacts**      |                 |
-| contacts.getStatuses          | [planned](../../issues/17) |
+| contacts.getStatuses          | [planned](../issues/17) |
 | contacts.getContacts          | [implemented](#contactsgetcontacts) |
-| contacts.importContacts       | [planned](../../issues/17) |
-| contacts.deleteContact        | [planned](../../issues/17) |
-| contacts.deleteContacts       | [planned](../../issues/17) |
+| contacts.importContacts       | [planned](../issues/17) |
+| contacts.deleteContact        | [planned](../issues/17) |
+| contacts.deleteContacts       | [planned](../issues/17) |
 | **Working with the Black List**|                 |
 | contacts.block                | _not implemented_ |
 | contacts.unblock              | _not implemented_ |
 | contacts.getBlocked           | _not implemented_ |
 | **Working with Messages**      |                 |
 | messages.sendMessage          | [implemented](#messagessendmessage) |
-| messages.sendMedia            | [planned](../../issues/18) |
+| messages.sendMedia            | [planned](../issues/18) |
 | messages.setTyping            | [implemented](#messagessettyping) |
-| messages.getMessages          | [planned](../../issues/18) |
+| messages.getMessages          | [planned](../issues/18) |
 | messages.getDialogs           | [implemented](#messagesgetdialogs) |
 | messages.getHistory           | [implemented](#messagesgethistory) |
 | messages.search               | [implemented](#messagessearch) |
-| messages.readHistory          | [planned](../../issues/18) |
-| messages.readMessageContents  | [planned](../../issues/18) |
-| messages.deleteHistory        | [planned](../../issues/18) |
-| messages.deleteMessages       | [planned](../../issues/18) |
-| messages.receivedMessages     | [planned](../../issues/18) |
-| messages.forwardMessage       | [planned](../../issues/18) |
-| messages.forwardMessages      | [planned](../../issues/18) |
-| messages.sendBroadcast        | [planned](../../issues/18) |
+| messages.readHistory          | [planned](../issues/18) |
+| messages.readMessageContents  | [planned](../issues/18) |
+| messages.deleteHistory        | [planned](../issues/18) |
+| messages.deleteMessages       | [planned](../issues/18) |
+| messages.receivedMessages     | [planned](../issues/18) |
+| messages.forwardMessage       | [planned](../issues/18) |
+| messages.forwardMessages      | [planned](../issues/18) |
+| messages.sendBroadcast        | [planned](../issues/18) |
 | **Working with Chats**         |                 |
-| messages.getChats             | [planned](../../issues/19) |
-| messages.getFullChat          | [planned](../../issues/19) |
-| messages.editChatTitle        | [planned](../../issues/19) |
-| messages.editChatPhoto        | [planned](../../issues/19) |
-| messages.addChatUser          | [planned](../../issues/19) |
-| messages.deleteChatUser       | [planned](../../issues/19) |
-| messages.createChat           | [planned](../../issues/19) |
+| messages.getChats             | [planned](../issues/19) |
+| messages.getFullChat          | [planned](../issues/19) |
+| messages.editChatTitle        | [planned](../issues/19) |
+| messages.editChatPhoto        | [planned](../issues/19) |
+| messages.addChatUser          | [planned](../issues/19) |
+| messages.deleteChatUser       | [planned](../issues/19) |
+| messages.createChat           | [planned](../issues/19) |
 | **Working with Secret Chats**  |                 |
 | messages.getDhConfig          | _not implemented_ |
 | messages.requestEncryption    | _not implemented_ |
