@@ -61,13 +61,13 @@ The description of the methods is on the official [page](https://core.telegram.o
 | messages.forwardMessages      | [planned](../issues/18) |
 | messages.sendBroadcast        | [planned](../issues/18) |
 | **Working with Chats**         |                 |
-| messages.getChats             | [planned](../issues/19) |
-| messages.getFullChat          | [planned](../issues/19) |
-| messages.editChatTitle        | [planned](../issues/19) |
-| messages.editChatPhoto        | [planned](../issues/19) |
-| messages.addChatUser          | [planned](../issues/19) |
-| messages.deleteChatUser       | [planned](../issues/19) |
-| messages.createChat           | [planned](../issues/19) |
+| messages.getChats             | implemented |
+| messages.getFullChat          | implemented  |
+| messages.editChatTitle        | implemented  |
+| messages.editChatPhoto        | implemented  |
+| messages.addChatUser          | implemented  |
+| messages.deleteChatUser       | implemented  |
+| messages.createChat           | implemented  |
 | **Working with Secret Chats**  |                 |
 | messages.getDhConfig          | _not implemented_ |
 | messages.requestEncryption    | _not implemented_ |
