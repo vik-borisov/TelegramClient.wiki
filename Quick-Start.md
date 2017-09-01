@@ -1,7 +1,7 @@
 ### The first step is getting a instance of the ITelegramClient interface:
 
 ``` C#
- var client = new ClientFactory.BuildClient(ApiId, ApiHash, ServerAddress, ServerPort);
+ var client = ClientFactory.BuildClient(ApiId, ApiHash, ServerAddress, ServerPort);
 ```
 
 Parameters `ApiId`,` ApiHash`, `ServerAddress`,` ServerPort` you can get on the official [page](https://my.telegram.org/apps) Telegram
