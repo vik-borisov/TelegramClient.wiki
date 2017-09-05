@@ -150,10 +150,26 @@ The description of the methods is on the official [page](https://core.telegram.o
 `var results = await client.MessagesService.SearchUser(targetUser, query, limit);`
 
 ## messages.getChats
-`var results = await client.MessagesService.GetChatsAsync(chatIds);`
+`var chats= await client.MessagesService.GetChatsAsync(chatIds);`
 
-## messages.getChats
-`var results = await client.MessagesService.GetChatsAsync(chatIds);`
+## messages.getFullChat
+`var chatInfo = await client.MessagesService.GetFullChatAsync(chatId);`
+
+## messages.editChatTitle
+`var updates = await client.MessagesService.EditChatTitle(chatId, newTitle);`
+
+## messages.editChatPhoto
+`var updates = await client.MessagesService.EditChatPhoto(chatId, newPhoto);`
+
+## messages.addChatUser
+`var updates  = await client.MessagesService.AddChatUserAsync(chatId, user, limit);`
+
+## messages.deleteChatUser
+`var updates  = await client.MessagesService.DeleteChatUser(chatId, user);`
+
+## messages.createChat
+`var updates  = await client.MessagesService.CreateChatAsync(title, users);`
+
 # Working with Updates
 ## updates.getState 
 `var state = await client.GetCurrentState();`
