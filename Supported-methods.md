@@ -110,20 +110,20 @@ The description of the methods is on the official [page](https://core.telegram.o
 
 # Registration / Authorization
 ## auth.checkPhone
-`var isRegister = await client.SendCodeRequestAsync(phoneNumber);`
+`var isRegister = await client.AuthService.SendCodeRequestAsync(phoneNumber);`
 
 ## auth.sendCode
-`var hash = await client.SendCodeRequestAsync(NumberToAuthenticate);`
+`var hash = await client.AuthService.SendCodeRequestAsync(NumberToAuthenticate);`
 
 ## auth.signUp 
-`var user = await client.SignUpAsync(phoneNumber, phoneCodeHash, code, firstName, lastName);`
+`var user = await client.AuthService.SignUpAsync(phoneNumber, phoneCodeHash, code, firstName, lastName);`
 
 `phoneCodeHash` SMS-message ID
 
 `code` is valid numerical code from the SMS-message
 
 ## auth.signIn 
-`var user = await client.MakeAuthAsync(NumberToAuthenticate, hash, code);`
+`var user = await client.AuthService.MakeAuthAsync(NumberToAuthenticate, hash, code);`
 
 `hash` from [auth.sendCode](#authsendcode) method
 
@@ -131,31 +131,31 @@ The description of the methods is on the official [page](https://core.telegram.o
 
 # Working with Contacts
 ## contacts.getContacts 
-`var contacts = await client.GetContactsAsync();`
+`var contacts = await client.ContactsService.GetContactsAsync();`
 
 # Working with Messages
 ## messages.sendMessage
-`var update = await client.SendMessageAsync(targetUser, text);`
+`var update = await client.MessagesService.SendMessageAsync(targetUser, text);`
 
 ## messages.setTyping
-`var contacts = await client.SendTypingAsync(targetUser);`
+`var contacts = await client.MessagesService.SendTypingAsync(targetUser);`
 
 ## messages.getDialogs
-`var dialogs = await client.GetUserDialogsAsync(limit);`
+`var dialogs = await client.MessagesService.GetUserDialogsAsync(limit);`
 
 ## messages.getHistory
-`var messages = await client.GetHistoryAsync(targetUser, file, offset, maxId, limit);`
+`var messages = await client.MessagesServiceGetHistoryAsync(targetUser, file, offset, maxId, limit);`
 
 ## messages.search
-`var results = await client.SearchUser(targetUser, query, limit);`
+`var results = await client.MessagesService.SearchUser(targetUser, query, limit);`
 
 # Working with Updates
 ## updates.getState 
 `var state = await client.GetCurrentState();`
 
 ## updates.getDifference
-`var updates = await client.GetUpdates(state);`
+`var updates = await client.UpdatesService.GetUpdates(state);`
 
 # Working with Files
 ## upload.getFile   
-`var file = await client.GetFile(location, filePartSize, offcet);`
+`var file = await client.UploadService.GetFile(location, filePartSize, offcet);`
