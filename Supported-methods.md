@@ -144,11 +144,16 @@ The description of the methods is on the official [page](https://core.telegram.o
 `var dialogs = await client.MessagesService.GetUserDialogsAsync(limit);`
 
 ## messages.getHistory
-`var messages = await client.MessagesServiceGetHistoryAsync(targetUser, file, offset, maxId, limit);`
+`var messages = await client.MessagesService.GetHistoryAsync(targetUser, file, offset, maxId, limit);`
 
 ## messages.search
 `var results = await client.MessagesService.SearchUser(targetUser, query, limit);`
 
+## messages.getChats
+`var results = await client.MessagesService.GetChatsAsync(chatIds);`
+
+## messages.getChats
+`var results = await client.MessagesService.GetChatsAsync(chatIds);`
 # Working with Updates
 ## updates.getState 
 `var state = await client.GetCurrentState();`
