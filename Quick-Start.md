@@ -9,14 +9,14 @@ Parameters `ApiId`,` ApiHash`, `ServerAddress`,` ServerPort` you can get on the 
 ### The next step is to set up a connection to the Telegram server
 
 ``` C# 
-await client.ConnectAsync();
+await client.ConnectService.ConnectAsync();
 ```
 
 ### The third step is authentication
 Ask Telegram send us a phone authentication code
 
 ``` C# 
-var hash = await client.SendCodeRequestAsync(NumberToAuthenticate);
+var hash= await client.AuthService.SendCodeRequestAsync(NumberToAuthenticate);
 ```
 
 We write the code from the SMS into the variable `code`
@@ -24,7 +24,7 @@ We write the code from the SMS into the variable `code`
 Sending to Telegram authenticate request
 
 ``` C# 
-var user = await client.MakeAuthAsync(NumberToAuthenticate, hash, code);
+var user = await client.AuthService.MakeAuthAsync(NumberToAuthenticate, hash, code);
 ```
 
 If user have two factor authentification, then code must be
@@ -33,14 +33,14 @@ If user have two factor authentification, then code must be
 TUser user;
 try
 {
-    user = await client.MakeAuthAsync(NumberToAuthenticate, hash, code);
+    user = await client.AuthService.MakeAuthAsync(NumberToAuthenticate, hash, code);
 }
 catch (CloudPasswordNeededException)
 {
-    var password = await client.GetPasswordSetting();
-    var passwordStr = PasswordToAuthenticate;
+   var password = (TPassword) await client.AuthService.GetPasswordSetting();
+   var passwordStr = PasswordToAuthenticate;
 
-    user = await client.MakeAuthWithPasswordAsync(password, passwordStr);
+   user = await client.AuthService.MakeAuthWithPasswordAsync(password, passwordStr);
 }
 ```
 
@@ -48,7 +48,7 @@ The Telegram client saves the session in the bin folder of your application afte
 
 Check passed authentication through method 
 ``` C# 
-var isAuthorized = client.IsUserAuthorized();
+var isAuthorized = client.AuthService.IsUserAuthorized();
 ```
 ### To receive updates, you must subscribe to the event
 ``` C#
@@ -60,5 +60,5 @@ client.Updates.RecieveUpdates += update =>
 
 ### To send message you must call the method
 ``` C#
-await client.SendMessageAsync(new TInputPeerUser { UserId = userId}, messsage);
+await client.MessagesService.SendMessageAsync(new TInputPeerUser{ UserId = userId}, messsage);
 ```
