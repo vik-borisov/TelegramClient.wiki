@@ -60,5 +60,5 @@ client.Updates.RecieveUpdates += update =>
 
 ### To send message you must call the method
 ``` C#
-await client.SendMessageAsync(new TlInputPeerUser { UserId = userId}, messsage);
+await client.SendMessageAsync(new TInputPeerUser { UserId = userId}, messsage);
 ```
