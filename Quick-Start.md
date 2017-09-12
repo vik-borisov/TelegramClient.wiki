@@ -30,7 +30,7 @@ var user = await client.MakeAuthAsync(NumberToAuthenticate, hash, code);
 If user have two factor authentification, then code must be
 
 ``` C#
-TlUser user;
+TUser user;
 try
 {
     user = await client.MakeAuthAsync(NumberToAuthenticate, hash, code);
