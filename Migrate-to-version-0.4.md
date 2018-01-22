@@ -11,7 +11,7 @@ v.3
 return ClientFactory.BuildClient(ApiId, ApiHash, ServerAddress, ServerPort);
 ```
 
-v.2
+v.4
 
 ``` C#
 var settings = new FactorySettings
