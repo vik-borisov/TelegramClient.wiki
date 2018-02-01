@@ -1,6 +1,3 @@
-### What API layer is supported?
-The latest one - 57.
-
 ### I get a xxxMigrationException or a MIGRATE_X error!
 TelegramClient library should automatically handle these errors. If you see such errors, please open a new Github issue with the details (include a stacktrace, etc.).
 
